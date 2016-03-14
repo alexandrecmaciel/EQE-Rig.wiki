@@ -11,7 +11,7 @@ password : LABeqe918
 * On the monochromator handheld controller, set aperture to 500um (SLIT ADJ >>> 500 >>> ENTER), set the wavelength to 0 nm to get white light (GO TO lambda >>> 0 >>> ENTER). Use this settings to make sure that the system is aligned and the box is not blocking the light beam;
 * If using the Lock-in Amplifier, turn on the chopper. After a few seconds the frequency should be displayed as 290 Hz. Otherwise, use the knob to set 290 Hz. If using the Keithley Sourcemeter, make sure that the chopper is not blocking the beam by rotating the wheel until the beam is unblocked;
 
-### Postion calibration
+### Position calibration
 * On the monochromator handheld controller, set the wavelength to 550 nm to get white light (GO TO lambda >>> 500 >>> ENTER);
 * Slide the photodiode in front of the bean;
 
