@@ -8,7 +8,7 @@ password : LABeqe918
 * Turn on the lamp power supply, and start lamp
 * Turn on the monochromator using the switch near the wall socket. Wait for the monochromator complete its reseting procedure;
 * Turn on the chopper. After a few seconds the frequency should be displayed as 290 Hz. Otherwise, use the knob to set 290 Hz;
-* On the monochromator handheld controller, set apperture to 500um (Slit Adj. -> 500 -> Enter), set the wavelenght to 0 nm to get white light (Go to -> 0 -> Enter). Use this settings to make sure that the system is aligned and the box is not blocking the light beam;
+* On the monochromator handheld controller, set apperture to 500um (Slit Adj. >>> 500 >>> Enter), set the wavelenght to 0 nm to get white light (Go to lambda >>> 0 >>> Enter). Use this settings to make sure that the system is aligned and the box is not blocking the light beam;
 
 ## Range - Filters
 * 300 nm - 800 nm  : No filter
